@@ -1,10 +1,3 @@
-from pathlib import Path
-
-content = """# Abrar Khan
-
-Computer Science student with a strong interest in software development, problem solving, and AI.  
-I enjoy building my skills across programming, systems, databases, and machine learning.
-
 ## About Me
 - **Name:** Abrar Khan
 - **Field:** Computer Science
